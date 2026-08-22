@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nom": "ali",
+        "telephone": "0000007",
+        "email": "kamal@gmail.com"
+    },
+    {
+        "id": 2,
+        "nom": "kamal",
+        "telephone": "067888888888",
+        "email": "ali@gmiail.com"
+    },
+    {
+        "id": 3,
+        "nom": "yassine",
+        "telephone": "067888888888",
+        "email": "yassine@gmail.com"
+    }
+]
